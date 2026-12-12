@@ -1,5 +1,21 @@
 # Vp Attendance Card
 
+<p align="center">
+  <a href="https://github.com/kgshankar527">
+    <img src="https://img.shields.io/badge/Owner-kgshankar527-181717?style=for-the-badge&logo=github&logoColor=white" alt="Owner: kgshankar527">
+  </a>
+  <a href="https://kgshankar527.github.io/-Attendance-pro/">
+    <img src="https://img.shields.io/badge/Open-Project-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open the live project">
+  </a>
+  <img src="https://img.shields.io/github/last-commit/kgshankar527/-Attendance-pro?label=Last%20Updated&style=for-the-badge" alt="Last updated">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JSON-000000?style=flat&logo=json&logoColor=white" alt="JSON">
+</p>
+
 **Vp Attendance Card** एक हल्का, मोबाइल-फ्रेंडली और पूरी तरह ब्राउज़र-आधारित Attendance एवं Salary Management application है। यह HTML एकल और मल्टी-वर्कर दोनों प्रकार की attendance sheets बनाने, मासिक वेतन गणना करने, प्रिंट/PDF एक्सपोर्ट करने और डेटा बैकअप/restore करने के लिए बनाया गया है।
 
 ## मुख्य सुविधाएं
